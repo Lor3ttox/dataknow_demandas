@@ -58,8 +58,6 @@ Durante el desarrollo se utilizó un token de acceso de Hugging Face para consum
 
 **Importante:**
 - El token fue eliminado del código antes de publicar el repositorio en GitHub, ya que GitHub cuenta con mecanismos de protección que bloquean automáticamente los commits que contienen credenciales sensibles.
-- Para ejecutar el notebook de consulta, el token debe ser configurado nuevamente como variable de entorno o agregado de forma segura en el entorno de ejecución.
-- En ningún caso se recomienda versionar credenciales directamente en el código.
 
 ## Tecnologías utilizadas
 
